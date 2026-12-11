@@ -1,0 +1,11 @@
+JULEBORD 2026 – 40 hemmelige oppdrag
+
+Dette er en Node.js-nettside, ikke en ferdig publisert nettadresse.
+1. Pakk ut ZIP-filen. Installer Node.js om nødvendig.
+2. Åpne terminal i mappen og kjør npm install og npm start.
+3. Åpne http://localhost:3000 på maskinen. For andre mobiler på samme Wi-Fi, åpne http://MASKINENS-LOKALE-IP:3000. Tillat port 3000 i brannmur om nødvendig. Nettverket må tillate kommunikasjon mellom enheter.
+4. Trykk «Vis felles QR-kode» fra den adressen deltakerne faktisk skal bruke, og skriv ut koden. Ikke bruk localhost-koden på andre mobiler.
+
+For offentlig nettadresse: publiser mappen på en Node.js-vert. Startkommando npm start. Bruk en vedvarende disk, og sett DATA_FILE til en fil på disken. PUBLIC_URL kan settes til den offentlige HTTPS-adressen. Gratis hosting kan ha begrensninger og midlertidig lagring; ingen hosting er aktivert her.
+
+Oppdragene kan endres i tasks.json før festen. Oppdrag deles ut uten duplikater fra én serverprosess; nettleseren husker oppdraget lokalt. Privat modus, sletting av nettleserdata eller bytte av nettleser kan gi et nytt oppdrag. Ingen navn samles inn. Serveren lagrer tilfeldige ID-er og oppdragsstatus. For å nullstille lokalt: stopp serveren, slett state.json, start serveren igjen. Fjern også lokale nettleserdata dersom du tester på nytt. Ikke nullstill under festen.

@@ -1,0 +1,1 @@
+{"name":"julebord-oppdrag","version":"1.0.0","private":true,"scripts":{"start":"node server.js"},"dependencies":{"qrcode":"^1.5.4"}}
